@@ -62,3 +62,26 @@ Docs: https://docs.expo.dev/eas/index.md
 ## Contexto do produto
 App local de comparação de preços entre mercados.
 Entidades: Mercado, Produto, Preço (histórico).
+
+# AGENTS.md — Comparador de Preços
+
+## Stack
+- React Native + Expo + TypeScript
+- SQLite local (expo-sqlite)
+- Expo Router para navegação
+
+## Estrutura
+- /app        → telas (Expo Router)
+- /src/db     → camada de acesso ao SQLite
+- /src/models → tipos TS
+- /src/services → regras de negócio
+
+## Regras
+- Sempre tipar com TypeScript estrito
+- Nunca commitar node_modules
+- Toda query SQL vive em /src/db
+- Testes com Jest
+
+## Contexto do produto
+App local de comparação de preços entre mercados.
+Entidades: Mercado, Produto, Preço (histórico).
